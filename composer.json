@@ -1,0 +1,34 @@
+{
+  "name": "allswap/yii2-crypto-address-validator",
+  "description": "Zero-dependency Yii2 validator for multi-chain cryptocurrency address checksums, mandatory destination tags/memos, and address-poisoning detection across 12 core blockchain families.",
+  "type": "yii2-extension",
+  "keywords": [
+    "yii2",
+    "extension",
+    "validator",
+    "crypto",
+    "blockchain",
+    "address-validation",
+    "base58check",
+    "bech32",
+    "destination-tag"
+  ],
+  "homepage": "https://allswap.io/tools/address-validator",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Nuo Zhang",
+      "email": "zhangglnuo@gmail.com",
+      "homepage": "https://allswap.io/learn"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "yiisoft/yii2": "~2.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "allswap\\yii2\\address\\": "src/"
+    }
+  }
+}
